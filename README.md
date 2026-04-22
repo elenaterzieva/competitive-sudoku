@@ -29,6 +29,7 @@ Certain moves create *cascading fills* that force the opponent into a specific r
 
 **Alpha-beta tree**
 The tree alternates between `MaxNode` (agent's turn, maximises score) and `MinNode` (opponent's turn, minimises score). Scoring is exponential: completing a row/column/block of length *n* scores `2^n - 1`, making completions disproportionately valuable. Pruning removes branches that cannot affect the final decision.
+
 ---
 
 ## Part 2 — MCTS with Neural Network Evaluation
